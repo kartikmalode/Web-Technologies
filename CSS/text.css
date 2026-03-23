@@ -1,0 +1,27 @@
+#heading{
+    color: red;
+    text-align: center;
+    letter-spacing: 8px;
+    text-decoration: underline;
+    text-decoration-color: black;
+    text-decoration-thickness: 5px;
+    text-decoration-style: underline;
+    text-shadow: 10px 10px 10px grey;
+}
+
+#para{
+    color: blue;
+    line-height: 30px;
+    word-spacing: 10px;
+    text-transform: capitalize;
+}
+#box1{
+    height: 200px;
+    width: 300px;
+    background-color: yellow;
+    
+}
+
+#box1:hover{
+box-shadow: 10px 10px 10px orange;
+}

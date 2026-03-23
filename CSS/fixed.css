@@ -1,0 +1,32 @@
+#header{
+    height: 100px;
+    width: 100%;
+    background-color: black;
+    position: fixed;
+    top: 0px;
+
+}
+
+#main-container{
+    height: 1000px;
+    width: 100%;
+    background-color: aqua;
+}
+#footer{
+     height: 300px;
+    width: 100%;
+    background-color: green;
+}
+#box1{
+    height: 100px;
+    width: 100%;
+    background-color: orange;
+    margin-top: 110px;
+}
+#box2{
+    height: 100px;
+    width: 100%;
+    background-color: red;
+   position: sticky;
+   top: 100px;
+}

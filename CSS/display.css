@@ -1,0 +1,23 @@
+h1,h2{
+    display: inline;
+}
+
+b,i{
+    display: block;
+}
+#box1{
+    background-color: red;
+}
+
+#box2{
+    background-color: orange;
+}
+#box3{
+    background-color: aqua;
+}
+
+#box1,#box2,#box3{
+    height: 200px;
+    width: 200px;
+    display: inline-block;
+}

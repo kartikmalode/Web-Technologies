@@ -1,0 +1,68 @@
+#main-container{
+    height: 600px;
+    width: 100%;
+    border: 2px solid;
+}
+
+#king{
+    height: 100px;
+    width: 100px;
+    position: absolute;
+    top: 100px;
+    left: 100px;
+}
+#king:hover{
+    z-index: 1;
+}
+#queen{
+    height: 100px;
+    width: 100px;
+    position: absolute;
+    top: 130px;
+    left: 130px;
+}
+#queen :hover{
+     z-index: 1;
+}
+#jack{
+    height: 100px;
+    width: 100px;
+    position: absolute;
+    top: 160px;
+    left: 160px;
+}
+#jack:hover{
+    z-index: 1;
+}
+
+#king2{
+    height: 100px;
+    width: 100px;
+    position: absolute;
+    top: 100px;
+    left: 320px;
+}
+#king2:hover{
+    z-index: 1;
+}
+#queen2{
+    height: 100px;
+    width: 100px;
+    position: absolute;
+    top: 130px;
+    left: 300px;
+}
+#jack2{
+    height: 100px;
+    width: 100px;
+    position: absolute;
+    top: 160px;
+    left: 280px;
+}
+#ace{
+    height: 100px;
+    width: 100px;
+    position: absolute;
+    top: 190px;
+    left: 220px;
+}

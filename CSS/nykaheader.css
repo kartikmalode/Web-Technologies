@@ -1,0 +1,146 @@
+#header1{
+    height: 50px;
+    width: 100%;
+    background-color: rgb(255, 161, 213);
+    margin-top: 0px;
+    display: flex;
+}
+
+#box1{
+    height: inherit;
+    width: 60%;
+    /* border: 1px solid; */
+}
+
+#box2{
+    height: inherit;
+    width: 30%;
+    /* border: 1px solid; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#box2>.imgicon{
+    height: 20px;
+    width: 20px;
+}
+#box2>.text{
+   font-family: Arial, Helvetica, sans-serif;
+}
+
+#box3{
+    height: inherit;
+    width: 10%;
+}
+
+#header2{
+    height: 80px;
+    width: 100%;
+    /* border: 2px solid ; */
+    display: flex;
+}
+#box4{
+    height: inherit;
+    width: 60%;
+    /* border: 2px solid; */
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+
+}
+
+#box4>#logo{
+    height: 80px;
+    width: 80px;
+    margin-left: 40px;
+}
+#box4>.links{
+    color: black;
+    font-size: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    text-decoration: none;
+}
+#box5{
+    height: inherit;
+    width: 30%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#box5>#search-icon{
+    height: 40px;
+    width: 30px;
+    border: 1px solid;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-right: none;
+    background-color: rgb(244, 241, 241);
+    color: gray;
+    
+
+}
+
+
+#search-icon>img{
+    height: 15px;
+    width: 15px;
+    
+}
+#box5>input{
+    height: 38px;
+    width: 50%;
+    border: 1px solid;
+    outline: none;
+    border-left: none;
+    color: gray;
+    background-color: rgb(244, 241, 241);
+    
+}
+#box5>#button{
+    background-color: palevioletred;
+    color: white;
+    height: 30px;
+    border: 0px solid palevioletred;
+    
+
+}
+#box5>img{
+    height: 20px;
+    width: 20px;
+}
+
+#header3{
+    height: 70px;
+    width: 100%;
+    border-top: 1px solid gray;
+    border-bottom: 1px solid gray;
+    display: flex;
+}
+
+#part1{
+    height: inherit;
+    width: 13%;
+    /* border: 3px solid red; */
+}
+#part2{
+    height: inherit;
+    width: 75%;
+    /* border: 3px solid red; */
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+#part2>#linkss{
+    color: rgb(118, 117, 117);
+    text-decoration: none;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+}
+#part3{
+    height: inherit;
+    width: 12%;
+    /* border: 3px solid red; */
+}

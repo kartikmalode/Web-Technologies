@@ -1,0 +1,17 @@
+#box{
+    height: 300px;
+    width: 300px;
+    
+    /* border-left-color: orange;
+    border-top: none; */
+    /* border-radius: 50px 0px 50px 0px; */
+    /* border-radius: 50px; */
+    border-radius: 50%;
+}
+img{
+    border-radius: 50%;
+}
+
+img:hover{
+ border: 5px solid rgb(236, 42, 188);
+}

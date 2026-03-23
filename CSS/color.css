@@ -1,0 +1,11 @@
+#box{
+    height: 100px;
+    width: 200px;
+    /* background-color: #ffff05;
+    background-color: aqua;
+    background-color: rgb(90,25,244);
+    background-color: rgba(240, 0, 120, 0.6);
+    background-color: hsl(320, 30%, 25%); */
+    /* background-color: hsla(120, 50%, 75%, 0.8); */
+    background-color: #ff6200;
+}

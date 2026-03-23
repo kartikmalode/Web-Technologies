@@ -1,0 +1,159 @@
+#header {
+    height: 300px;
+    width: 100%;
+    /* border: 2px solid; */
+    /* display: flex;
+    align-items: center;
+    justify-content: space-around; */
+
+
+}
+#row1{
+    height: 60px;
+    width: 100%;
+    /* border: 2px solid purple; */
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    border-bottom: 1px solid gray;
+
+}
+#row2{
+    height: 50px;
+    width: 100%;
+    /* border: 1px solid; */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+#logo{
+    height: 20px;
+    width: 30%;
+    /* border: 2px solid black; */
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+
+}
+#apollo-logo{
+    height: 20px;
+    width: 50%;
+    /* border: 2px solid blue; */
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+#apollo-logo>img{
+    height: 50px;
+}
+#apollo-loc{
+    height: 100px;
+    width: 10%;
+    /* border: 1px solid pink; */
+    display: flex;
+    align-items: center;
+    justify-content:right;
+}
+
+#add{
+    color: gray;
+    font-size: 13px;
+}
+#add>b{
+    color: #1f5d57;
+    font-size: 15px;
+}
+
+#apollo-loc>img{
+    height: 25px;
+    width: 80%;
+}
+
+#empty{
+    height: 100px;
+    width: 100%;
+    /* border: 2px solid red; */
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+#cart{
+    height: 100px;
+    width: 20%;
+    /* border: 2px solid green; */
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+#cart-logo>img{
+    height: 25px;
+    /* display: flex; */
+}
+#user{
+    height: 80px;
+    width: 60%;
+    /* border: 2px solid brown;
+    border-radius: 30%; */
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+#login{
+    height: 40px;
+    width: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    background-color: white;
+    border-radius: 10px;
+}
+#login>img{
+    height: 20px;
+    width: 15px;
+}
+
+/* #user>img{
+    height: 50px ;
+   
+} */
+
+
+
+#menu {
+    height: 20px; 
+    width: 100%;  
+    gap: 60px;
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+}
+
+#menu>a {
+    height: inherit;
+    text-decoration: none;
+    color: black;
+    font-family:Arial, Helvetica, sans-serif;
+    font-size: 15px;
+
+}
+
+
+
+
+#categories {
+    height: 50px;
+    width: 100%;
+    background: #1f5d57;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+#categories>a{
+    font-size: 14px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+

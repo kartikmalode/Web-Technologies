@@ -1,0 +1,13 @@
+/* #box{
+    height: 500cm;
+    width: 700cm;
+    background-color: aqua;
+} */
+#box{
+    height: 50vh;
+    width: 30vw;
+    /* background-color: aqua; */
+    border: 2px solid black;
+    padding: 30px;
+    margin-left: 50px;
+}

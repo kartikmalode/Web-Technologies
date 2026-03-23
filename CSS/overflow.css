@@ -1,0 +1,27 @@
+#box{
+    height: 300px;
+    width: 300px;
+    background-color: palegoldenrod;
+    overflow: auto;
+    /* overflow-y: auto; */
+}
+#box::-webkit-scrollbar{
+  width: 10px;
+}
+#box::-webkit-scrollbar-track{
+    background-color: pink;
+}
+#box::-webkit-scrollbar-thumb{
+    background-color: aquamarine;
+    border-radius: 20px;
+   
+}
+
+#box2{
+    height: 300px;
+    width: 100%;
+    overflow-x: auto;
+    background-color: bisque;
+    display: flex;
+
+}

@@ -1,0 +1,18 @@
+#main-container{
+   height: 700px;
+   width: 100%;
+   border: 2px solid ;
+   background-image: url("https://img.freepik.com/premium-vector/geometric-gradient-technology-background_23-2149110132.jpg?semt=ais_rp_progressive&w=740&q=80");
+   background-repeat: no-repeat;
+   background-position: center;
+   background-size: cover;
+   /* background-size: 100% 700px; */
+   display: flex;
+   justify-content: center;
+   align-items: center;
+}
+#login-container{
+    height: 300px;
+    width: 300px;
+    border: 5px solid skyblue;
+}

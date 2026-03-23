@@ -1,0 +1,36 @@
+*{
+    background-color: bisque;
+}
+
+#redbox{
+   
+    background-color: red;
+}
+
+#yellowbox{
+    background-color: yellow;
+   
+}
+
+#greenbox{
+    
+    background-color: green;
+}
+
+#redbox, #yellowbox,#greenbox{
+    height: 200px;
+    width: 200px;
+}
+
+
+.redbox{
+   background-color: red;
+}
+.orangebox{
+    background-color: orange;
+}
+
+.redbox, .orangebox{
+    height: 200px;
+    width: 100%;
+}

@@ -1,0 +1,25 @@
+#container{
+    height: 800px;
+    width: 100%;
+    border: 2px solid;
+    position: relative;
+}
+#banner-img{
+    height: 400px;
+    width: 100%;
+}
+#cards-container{
+    height: 300px;
+    width: 100%;
+    border: 2px solid green;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    position: absolute;
+    top: 250px;
+}
+.card{
+    height:280px ;
+    width: 300px;
+    border: 2px solid red;
+}

@@ -1,0 +1,32 @@
+/* section h1{
+    color: aqua;
+} */
+
+section>h1{
+color: brown;
+}
+
+section>div>h1{
+    color: orange;
+}
+
+section>article>div>h1{
+    color: aqua;
+}
+/* 
+section+h1{
+    color: red;
+} */
+
+section~h1{
+    color: blue;
+}
+#menmenu{
+    height: 300px;
+    width: 100%;
+    background-color: pink;
+    display: none;
+}
+#men:hover+#menmenu{
+    display: block;
+}

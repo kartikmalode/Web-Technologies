@@ -1,0 +1,84 @@
+#box{
+    height: 200px;
+    width: 200px;
+    background-color: black;
+}
+#box:hover{
+    height: 200px;
+    width: 200px;
+    background-color: red;
+}
+
+#btn{
+    height: 40px;
+    width: 100px;
+    background-color: aqua;
+    border-radius: 15px;
+    border: none;
+    cursor: pointer;
+}
+#btn:hover{
+    height: 40px;
+    width: 100px;
+    background-color: rgb(123, 233, 233);
+   color: white;
+}
+input:focus{
+    background-color: antiquewhite;
+}
+
+a:link{
+color: aquamarine;
+}
+
+a:visited {
+    color: rgb(102, 102, 244);
+}
+
+a:active{
+    color: red;
+}
+/* p:nth-child(1){
+    color: aqua;
+} */
+
+ p:nth-child(odd){
+    background-color: aqua;
+}
+
+p:nth-child(even){
+    background-color: rosybrown;
+}
+p:last-child{
+    color: red;
+}
+
+
+p::first-line{
+    background-color: aquamarine;
+}
+p::selection{
+    background-color: palevioletred;
+}
+
+h1::first-letter{
+    background-color: brown;
+    font-size: 50px;
+}
+
+h1::before{
+    content: "Hi 😊";  
+}
+
+h1::after{
+    content: "bye";  
+}
+
+input::placeholder{
+    color: red;
+}
+ 
+li::marker{
+    color: rgb(205, 36, 202);
+}
+ 
